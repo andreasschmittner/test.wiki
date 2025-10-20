@@ -1,7 +1,7 @@
 ```mermaid
 graph LR
     A --> B[Pre‑process• Detrend• Normalise• Spherical‑harmonic transform]
-    B --> C[Encoder<br/>ResNet‑style 1‑D Conv. blocks<br/>Latent vector (L eq 1024)]
+    B --> C[Encoder<br/>ResNet‑style 1‑D Conv. blocks<br/>Latent vector]
     C --> D[Latent dynamics]
     D -->|Neural ODE| D1[Continuous‑time ODE integrator]
     D -->|Transformer| D2[Self‑attention (2 layers, 8 heads)]
