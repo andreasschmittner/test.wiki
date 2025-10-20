@@ -1,3 +1,4 @@
+```mermaid
 graph LR
     A[Raw ESM fields<br/>(3‑D, T, q, u, v …)] --> B[Pre‑process<br/>• Detrend<br/>• Normalise<br/>• Spherical‑harmonic transform]
     B --> C[Encoder<br/>ResNet‑style 1‑D Conv. blocks<br/>Latent vector (L = 1024)]
@@ -25,4 +26,4 @@ graph LR
     style F fill:#BBDEFB,stroke:#0D47A1,stroke-width:2px
     style G fill:#F0F4C3,stroke:#AFB42B,stroke-dasharray: 4 4
     style H fill:#D7CCC8,stroke:#5D4037,stroke-dasharray: 4 4
-
+```
