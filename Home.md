@@ -1,6 +1,6 @@
 ```mermaid
 graph LR
-    A[Raw ESM fields(3‑D, T, q, u, v …)] --> B[Pre‑process<br/>• Detrend<br/>• Normalise<br/>• Spherical‑harmonic transform]
+    A[Raw ESM fields(3‑D, T, q, u, v …)] --> B[Pre‑process• Detrend• Normalise• Spherical‑harmonic transform]
     B --> C[Encoder<br/>ResNet‑style 1‑D Conv. blocks<br/>Latent vector (L = 1024)]
     C --> D[Latent dynamics]
     D -->|Neural ODE| D1[Continuous‑time ODE integrator]
